@@ -1,5 +1,6 @@
-## Hi there 👋
+# `git commit -m "fix: taught the LLM what clean code means again"`
 
+ML Engineer @ ESL FACEIT Group · Python · Terraform · K8s · GCP · Building MLOps abstractions so Data Scientists ship without the ops dread.
 <!--
 **asfer/asfer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
